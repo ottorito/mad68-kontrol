@@ -1,0 +1,5 @@
+node_modules/
+dist/
+
+# Klavye yedekleri kişisel makro içerebilir
+yedekler/

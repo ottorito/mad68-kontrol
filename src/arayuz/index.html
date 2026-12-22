@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:">
+  <title>MAD68 Kontrol</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <div class="baslik-serit" aria-hidden="true"></div>
+  <div class="kabuk">
+    <nav class="ray" aria-label="Bölümler">
+      <div class="marka">
+        <svg class="marka-isaret" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 26V12a9 9 0 0 1 18 0v14h-6V12a3 3 0 0 0-6 0v14z"/><rect x="7" y="22" width="6" height="4" class="kutup"/><rect x="19" y="22" width="6" height="4" class="kutup"/></svg>
+        <div><div class="marka-ad">MAD68 Kontrol</div><div class="marka-alt">Klavye merkezi</div></div>
+      </div>
+      <ul class="menu">
+        <li><a href="#genel" data-sayfa="genel">Genel bakış</a></li>
+        <li><a href="#isik" data-sayfa="isik">Aydınlatma</a></li>
+        <li><a href="#manyetik" data-sayfa="manyetik">Manyetik ayarlar</a></li>
+        <li><a href="#makro" data-sayfa="makro">Makrolar</a></li>
+        <li><a href="#rehber" data-sayfa="rehber">Rehber</a></li>
+        <li><a href="#durum" data-sayfa="durum">Ne çalışıyor?</a></li>
+      </ul>
+      <div class="canli-ray" id="canliRay" hidden></div>
+      <div class="baglanti" id="baglanti" aria-live="polite">
+        <span class="nabiz" aria-hidden="true"></span>
+        <div><div class="baglanti-ad">Aranıyor…</div><div class="baglanti-alt"></div></div>
+      </div>
+    </nav>
+    <main id="icerik" tabindex="-1"></main>
+  </div>
+  <div id="bildirimler" aria-live="polite"></div>
+  <script type="module" src="uygulama.js"></script>
+</body>
+</html>
